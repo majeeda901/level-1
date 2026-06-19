@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+    <style>
+        body {
+            height: 100vh;
+            background-color: whitesmoke;
+            margin: 0;
+            align-items: center;
+            display: flex;
+            font-family: Arial, Helvetica, sans-serif;
+            justify-content: center;
+        }
+        /*container*/
+        .container {
+            background-color: white;
+            padding: 30px 35px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        /*count size*/
+        #count {
+            margin: 20px 0px;
+            color: black;
+            font-size: 40px;
+        }
+        /*buttons*/
+        .buttons button{
+            padding: 10px 20px;
+            border: none;
+            font-size: medium;
+            border-radius: 5px;
+        }
+        /*increment button*/
+        .increase {
+            background-color: rgb(7, 207, 7);
+        }
+        /*decrease button*/
+        .decrease {
+            background-color: rgb(254, 81, 81);
+        }
+        .reset {
+            background-color: rgb(77, 77, 242);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Counter App</h1>
+        <div id="count">0</div>
+        <div class="buttons">
+            <button class="increase">increment</button>
+            <button class="decrease">decrement</button>
+            <button class="reset">reset</button>
+        </div>
+    </div>
+    <script>
+        //initial count
+        let count=0;
+     
+        const countdisplay=document.getElementById("count");
+        const incrementBtn=document.querySelector(".increase");
+        const decrementBtn=document.querySelector(".decrease");
+        const resetBtn=document.querySelector(".reset");
+        //increase class
+        incrementBtn.addEventListener("click",function(){
+            count++;
+            countdisplay.textContent=count;
+        });
+        //decrease class
+        decrementBtn.addEventListener("click",function(){
+            if(count>0){
+                count--;
+                countdisplay.textContent=count;
+            }
+        });
+        //reset class
+        resetBtn.addEventListener("click",function(){
+            count=0;
+            countdisplay.textContent=count;
+        })
+   </script>
+</body>
+</html>

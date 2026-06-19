@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Responsive Landing Page</title>
+
+     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background: #222;
+        }
+
+        .logo {
+            color: white;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a:link {
+            color: blue;
+            text-decoration: none;
+        }
+
+        .nav-links a:visited {
+            color: gray;
+        }
+
+        .nav-links a:hover {
+            color: red;
+        }
+
+        .nav-links a:active {
+            color: red;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: #f4f4f4;
+        }
+
+        .hero button {
+            padding: 10px 20px;
+            background: blue;
+            color: white;
+            border: none;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .hero button:hover {
+            background: grey;
+        }
+
+        /* Features */
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 60px;
+        }
+
+        .feature-box {
+            background: lightblue;
+            padding: 16px;
+            border-radius: 9px;
+            width: 160px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background: #050000;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Responsive */
+        @media (max-width: 550px) {
+            .features {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 9px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Codevda</h1>
+            <ul class="nav-links">
+                 <li><a href="#home">home</a></li>
+                <li><a href="#features">feature</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>           
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Built Modern Wensites</h2>
+        <p>Responsive,fast and user-friendly designs</p>
+        <button>Get Started</button>
+    </section>
+
+    <section id="features" class="features"></section>
+    <div class="feature-box">Fast</div>
+    <div class="feature-box">Responsive</div>
+    <div class="feature-box">user-friendly</div>
+    <div class="feature-box">Modern UL</div>
+
+    <footer id="contact">
+        <p>© 2026 Codeveda Technologies</p>
+    </footer>
+</body>
+</html>
